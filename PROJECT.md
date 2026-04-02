@@ -1,79 +1,37 @@
-# LodgeBeacon // Platform Delivery
+# LodgeBeacon Project Overview
 
-**Cross-Product Delivery Board**
-
----
-
-## Project Views
-
-### Backlog
-All open issues across LodgeBeacon repositories.
-
-### Ready
-Issues prioritized and ready for development.
-
-### In Progress
-Issues currently being worked on.
-
-### Review
-Pull requests and completed work awaiting review.
-
-### Blocked
-Issues blocked by dependencies or external factors.
-
-### Done
-Completed issues.
+**Local Development for Alfreton Hall**
 
 ---
 
-## Metadata Fields
+## Current Status
 
-| Field | Purpose | Options |
-|-------|---------|---------|
-| **Module** | Which product area | Display, Calendar, Continuity, Web, Docs, Brand, Ops |
-| **Priority** | Urgency level | P0 (Critical), P1 (High), P2 (Medium), P3 (Low) |
-| **Type** | Category of work | Feature, Bug, Documentation, Operations, Security |
-| **Status** | Current state | New, Ready, In Progress, Review, Blocked, Done |
-| **Owner** | Responsible person | Assignee |
-| **Target Release** | Planned version | e.g., v0.1.0, v0.2.0, v1.0.0 |
+LodgeBeacon is currently being developed as a **local project for Alfreton Hall** to address specific operational needs:
+
+- Digital signage for hall displays
+- Booking and calendar management
+- Business continuity planning tools
+- Web presence for the hall
 
 ---
 
-## Roadmap
+## Future Possibilities
 
-### Phase 1: Foundation (Q2 2026)
-- [ ] Architecture finalization
-- [ ] Development team establishment
-- [ ] Display module MVP
-- [ ] Documentation framework
+*This organizational structure exists to support future development if the project proves successful:*
 
-### Phase 2: Core Development (Q3 2026)
-- [ ] Display module beta
-- [ ] Calendar module development
-- [ ] Continuity module planning
-- [ ] Pilot hall onboarding
-
-### Phase 3: Expansion (Q4 2026)
-- [ ] Calendar module release
-- [ ] Web module development
-- [ ] Integration testing
-- [ ] CBF/CHBF support materials
-
-### Phase 4: Maturity (2027)
-- [ ] Full platform release
-- [ ] Multi-hall pilots
-- [ ] Community contributions
-- [ ] International consideration
+- Open sourcing for other Masonic halls
+- Alignment with UGLE initiatives (CBF, CHBF, MHAG)
+- Collaboration with other halls facing similar challenges
+- Contribution to the broader Masonic community
 
 ---
 
-## Quick Links
+## Repository Status
 
-- [Organization Profile](https://github.com/lodgebeacon)
-- [Documentation](https://github.com/lodgebeacon/lodgebeacon-docs)
-- [Mission Statement](https://github.com/lodgebeacon/.github/blob/main/MISSION.md)
-- [CBF/CHBF Information](https://www.ugle.org.uk)
+All repositories are currently in **planning phase**.
 
 ---
 
 **Last Updated:** 2026-04-02
+
+**Status:** Local development | Not publicly deployed
